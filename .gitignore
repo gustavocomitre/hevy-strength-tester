@@ -1,0 +1,4 @@
+.claude/
+*.png
+.vercel/
+.DS_Store
